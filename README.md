@@ -1,6 +1,6 @@
 # Reconstruction CT à vues limitées (30 angles)
 
-Projet réalisé à CentraleSupélec par Zakaria Ennoumi et Abdessamad Elkihel,
+Projet réalisé à CentraleSupélec par Abdessamad Elkihel et Zakaria Ennoumi ,
 encadré par Alexandre Bousse.
 
 ![Résultats](images_simples.png)
